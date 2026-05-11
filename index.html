@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PTNFASHION | Thời Trang Hiện Đại & Bền Vững</title>
+    <meta
+      name="description"
+      content="PTNFASHION cung cấp thời trang nam cao cấp: Áo Polo, Quần Jeans, Hoodie. Đạt chuẩn xuất khẩu và phong cách hiện đại."
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ClothingStore",
+        "name": "PTNFASHION",
+        "url": "https://ptnfashion.vercel.app",
+        "logo": "https://ptnfashion.vercel.app/images/logo.png",
+        "description": "Thương hiệu thời trang nam hiện đại, chuyên cung cấp áo Polo, quần Jeans và Hoodie đạt chuẩn xuất khẩu.",
+        "telephone": "02873066060",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Đường Phạm Thế Hiển, Quận 8",
+          "addressLocality": "TP. Hồ Chí Minh",
+          "addressCountry": "VN"
+        },
+        "sameAs": [
+          "https://www.facebook.com/ptnfashion",
+          "https://www.instagram.com/ptnfashion"
+        ]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "PTNFASHION có những dòng sản phẩm nổi bật nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PTNFASHION chuyên các dòng thời trang nam hiện đại bao gồm Áo Polo Hoofmark Form Regular, Quần Jeans Vintage Brown và các dòng Áo Hoodie nỉ cào bông ấm áp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Chính sách đổi trả tại PTNFASHION như thế nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chúng tôi hỗ trợ đổi trả sản phẩm trong vòng 7 ngày kể từ khi nhận hàng, áp dụng cho sản phẩm còn nguyên tem mác và lỗi từ nhà sản xuất."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <div class="logo">PTN<span>FASHION</span></div>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="about.html">Giới thiệu</a></li>
+            <li><a href="services.html">Sản phẩm</a></li>
+            <li><a href="index.html#portfolio">Bộ sưu tập</a></li>
+            <li><a href="index.html#pricing">Bảng giá</a></li>
+            <li><a href="index.html#contact">Liên hệ</a></li>
+          </ul>
+        </nav>
+        <div class="nav-icons">
+          <a
+            href="form.html"
+            class="user-icon"
+            style="
+              color: inherit;
+              text-decoration: none;
+              margin-right: 15px;
+              font-size: 20px;
+            "
+          >
+            <i class="fas fa-user"></i>
+          </a>
+          <a
+            href="cart.html"
+            class="cart-icon"
+            style="color: inherit; text-decoration: none"
+          >
+            <i class="fas fa-shopping-cart" id="cart-btn"></i>
+            <span id="cart-count">0</span>
+          </a>
+          <i class="fas fa-bars" id="menu-btn"></i>
+        </div>
+      </div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <form class="banner-search-form">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Nhập tên sản phẩm cần tìm..."
+          />
+          <button type="button" id="searchBtn" class="btn">
+            <i class="fas fa-search"></i> Tìm kiếm
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section id="shop" class="container">
+      <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+      <div class="product-grid">
+        <div
+          class="product-card"
+          itemscope
+          itemtype="https://schema.org/Product"
+        >
+          <div class="product-img">
+            <img
+              itemprop="image"
+              src="https://cdn.hstatic.net/products/1000360022/ao-polo-nam-hoofmark-form-regular_fdf6906e5b9841c3b4973d9d8b20dd2b_1024x1024.jpg"
+              alt="Áo polo"
+            />
+            <button class="add-to-cart" data-name="Áo polo" data-price="399000">
+              Thêm vào giỏ
+            </button>
+          </div>
+          <div class="product-info">
+            <h3 itemprop="name">Áo Polo Nam Hoofmark Form Regular</h3>
+            <p
+              class="price"
+              itemprop="offers"
+              itemscope
+              itemtype="https://schema.org/Offer"
+            >
+              <span itemprop="price">399000</span
+              ><span itemprop="priceCurrency" content="VND">đ</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img">
+            <img
+              src="https://cdn.hstatic.net/products/1000360022/ao-polo-nam-new-rules-form-regular_c64c7e77f5d94906a9e6bb83de820c62_1024x1024.jpg"
+              alt="Áo polo"
+            />
+            <button class="add-to-cart" data-name="Áo polo" data-price="379000">
+              Thêm vào giỏ
+            </button>
+          </div>
+          <div class="product-info">
+            <h3>Áo Polo Nam New Rules Form Regular</h3>
+            <p class="price">379.000đ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="container"
+      style="
+        margin-top: 40px;
+        padding: 20px;
+        background: #fdfdfd;
+        border-radius: 10px;
+      "
+    >
+      <h2 class="text-center" style="color: #0f2e71">Câu Hỏi Thường Gặp</h2>
+      <div style="max-width: 800px; margin: 0 auto">
+        <div style="margin-bottom: 20px">
+          <p><strong>Q: PTNFASHION có giao hàng toàn quốc không?</strong></p>
+          <p>
+            A: Có, chúng tôi hỗ trợ giao hàng tận nơi trên toàn quốc với thời
+            gian từ 2-4 ngày làm việc.
+          </p>
+        </div>
+        <div>
+          <p><strong>Q: Làm sao để chọn size áo chuẩn nhất?</strong></p>
+          <p>
+            A: Bạn có thể tham khảo bảng quy đổi size trong phần chi tiết sản
+            phẩm hoặc liên hệ hotline để được tư vấn dựa trên chiều cao và cân
+            nặng.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact-section">
+      <h2 class="text-center section-title">Liên Hệ Với Chúng Tôi</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <h3 class="contact-subtitle">Thông Tin Công Ty</h3>
+          <p style="font-size: 16px; margin-bottom: 15px">
+            <strong>PTNFASHION</strong> - Thương hiệu thời trang nam cao cấp.
+          </p>
+          <ul class="contact-list-info">
+            <li>
+              <span class="glyphicon glyphicon-map-marker"></span> Địa chỉ:
+              Đường Phạm Thế Hiển, Quận 8, TP. HCM
+            </li>
+            <li>
+              <span class="glyphicon glyphicon-phone-alt"></span> Điện thoại:
+              02873066060
+            </li>
+            <li>
+              <span class="glyphicon glyphicon-envelope"></span> Email:
+              cskh@ptnfashion.com
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-6"></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-container">
+        <div class="footer-col col-info">
+          <div class="footer-logo">PTN<span>FASHION</span></div>
+          <ul class="contact-list">
+            <li><i class="fas fa-phone-alt"></i> Tổng đài CSKH: 02873066060</li>
+            <li><i class="fas fa-envelope"></i> Email: cskh@ptnfashion.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          © Bản quyền thuộc về <span class="brand-highlight">PTNFASHION</span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
+d:\CAC_MON_THUC_HANH_STU\TH_Nhap_mon_Web_va_ung_dung\Do-An\css d:\CAC_MON_THUC_HANH_STU\TH_Nhap_mon_Web_va_ung_dung\Do-An\js
